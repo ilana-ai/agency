@@ -1223,7 +1223,7 @@ body.has-snap { padding-bottom: var(--snap-h, 72px); }   /* המחלקה היא 
    קטן בכוונה (הוראת אילנה, 6.11.2026: "שלא יהיה ענק"). */
 .hero-logo {
   display: block;
-  width: clamp(120px, 10vw, 145px); height: auto;
+  width: clamp(135px, 11.4vw, 165px); height: auto;
   margin: 0 auto clamp(14px, 1.6vw, 20px);
 }
 
