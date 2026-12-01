@@ -1618,6 +1618,8 @@ a.up-more:hover { text-decoration: underline; }
   .nav-dd-sub-menu { max-height: 0; overflow: hidden; visibility: hidden; padding-right: 0; transition: max-height .22s ease, visibility .22s; }
   .nav-dd-sub:hover .nav-dd-sub-menu, .nav-dd-sub:focus-within .nav-dd-sub-menu { max-height: 220px; visibility: visible; }
   .site-nav .nav-dd-sub-menu a { font-size: 14.5px; }
+  /* שדרוג בריחוף: טקסט בזהב בלי רקע. הרקע נשאר רק על הכותרת (אילנה, 1.12.2026) */
+  .site-nav .nav-dd-menu .nav-dd-sub-menu a:hover, .site-nav .nav-dd-menu .nav-dd-sub-menu a:focus-visible { color: #a87d27; background: none; }
   .nav-dd-sub:hover .nav-dd-label::after, .nav-dd-sub:focus-within .nav-dd-label::after { transform: rotate(225deg); margin-top: 4px; }
 }
 @media (max-width: 768px) {
