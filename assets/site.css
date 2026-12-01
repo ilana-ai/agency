@@ -1223,8 +1223,8 @@ body.has-snap { padding-bottom: var(--snap-h, 72px); }   /* המחלקה היא 
    קטן בכוונה (הוראת אילנה, 6.11.2026: "שלא יהיה ענק"). */
 .hero-logo {
   display: block;
-  width: clamp(230px, 24vw, 300px); height: auto;
-  margin: 0 auto clamp(20px, 2.4vw, 30px);
+  width: clamp(165px, 15vw, 200px); height: auto;
+  margin: 0 auto clamp(14px, 1.6vw, 20px);
 }
 
 /* משפט הסיום של דף הבית - שורה אחת במחשב (אילנה, 1.12.2026) */
