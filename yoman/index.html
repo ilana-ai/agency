@@ -32,6 +32,14 @@
   <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/assets/site.css?v=20261201j" />
   <script>try{var c=localStorage.getItem('crmTocClosed');if(c==='1'||(c===null&&innerWidth<1440))document.documentElement.classList.remove('toc-open')}catch(e){}</script>
+  <style>
+    .sum-list{list-style:none;padding:0;margin:clamp(22px,3vw,34px) 0;display:grid;gap:12px}
+    .sum-list li{position:relative;margin:0;padding:16px 58px 16px 20px;background:#fff;border:1px solid rgba(200,154,60,.42);border-radius:14px;box-shadow:0 8px 22px rgba(10,31,77,.07);line-height:1.6}
+    .sum-list li::before{content:"✓";position:absolute;right:16px;top:17px;width:27px;height:27px;border-radius:50%;background:linear-gradient(135deg,#e6cf8f,#c89a3c);color:#0a1f4d;font-weight:800;font-size:16px;line-height:27px;text-align:center}
+    .sum-list b{color:#14336e}
+    .sum-end{padding:20px 24px;border-radius:16px;background:#14275a;color:#f4efe2;text-align:center}
+    .sum-end p{color:inherit;margin:0;text-align:center}.sum-end p+p{margin-top:8px}.sum-end p+p b{color:#f0d48a}
+  </style>
 </head>
 <body>
 
@@ -599,6 +607,27 @@
       </div>
     </section>
 
+    <!-- ===== סיכום: מה מקבלים ===== -->
+    <section class="sec sec-band">
+      <div class="wrap">
+        <h2 id="summary" style="text-align:center">אז לסיכום, מה מקבלים במערכת היומן החכמה?</h2>
+        <p style="text-align:center">יש הבדל ענק בין יומן <b>שרק נותן לקבוע שעה</b> - ליומן <b style="color:#8a6414">שמנהל בשבילכם את כל מה שמסביב לפגישה</b> 🙂</p>
+        <ul class="sum-list">
+          <li><b>הוא יודע לבד מתי אתם לא פנויים</b> - מכל יומני הגוגל שלכם, של העסק, האישי, ואפילו המשותף עם בן או בת הזוג. כך שלקוח אף פעם לא יקבע על התור שלכם לרופא.</li>
+          <li><b>הלקוחות מקבלים אישור ותזכורת אוטומטית</b>, ואת הנוסח שלהם אתם משנים איך שאתם רוצים.</li>
+          <li><b>והלקוחות שומרים את הפגישה ביומן שלהם בלחיצת כפתור</b> - ואם היא אונליין, הקישור הישיר לזום או לגוגל-מיט כבר מחכה להם בפנים, <b>מבלי שתצטרכו לשלוח להם כלום</b>.</li>
+          <li><b>הכל בעברית, מימין לשמאל</b> - גם מה שהלקוחות רואים, וגם המסכים שלכם.</li>
+          <li><b>והוא מתאים את עצמו לשעות שלכם</b> - מגדירים פעם אחת באילו ימים ושעות אתם עובדים, וכמה זמן מנוחה אתם צריכים בין פגישה לפגישה, <b>והיומן כבר שומר על זה לבד</b>.</li>
+          <li>ואם יש יום שונה מהרגיל (למשל, רוצים לעבוד עד מאוחר, או לצאת לחופשה) - <b>משנים בלחיצת כפתור במסך, רק את הימים האלה, ואחריהם הכל חוזר לבד לרגיל</b>.</li>
+          <li><b>והפגישה מגיעה ישר ליומן הגוגל שלכם</b>, כולל הפרטים של הלקוח וקישור לגוגל-מיט או לזום.</li>
+        </ul>
+        <div class="sum-end">
+          <p><b>תחשבו כמה עולה לכם לקוח אחד ששכח ולא הגיע, או השעות שמתבזבזות לכם על "מתי נוח לך?" הלוך ושוב.</b></p>
+          <p>ופה מדובר ב-<b>97 ש"ח בלבד לחודש</b> - בלי דמי הקמה, <b>ואפשר לבטל בכל רגע</b>.</p>
+        </div>
+      </div>
+    </section>
+
     <!-- ===== הזמנה לשיחה ===== -->
     <section class="hero">
       <div class="wrap">
@@ -633,6 +662,7 @@
     <a href="#upgrades">שדרוגים</a>
     <a href="#price">המחיר</a>
     <a href="#how">איך מתחילים</a>
+    <a href="#summary">לסיכום</a>
     <a class="crm-toc-cta" href="https://calendar.ilana-ai.agency/" target="_blank" rel="noopener">לשריון שיחת חינם</a>
   </nav>
 
