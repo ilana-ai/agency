@@ -1593,6 +1593,7 @@ a.up-more:hover { text-decoration: underline; }
 .nav-dd { position: relative; display: flex; align-items: center; }
 .nav-dd-top { display: inline-flex; align-items: center; gap: 6px; }
 .nav-dd-top::after { content: ""; width: 6px; height: 6px; margin-top: -4px; flex: none; border-right: 2px solid var(--gold-lift); border-bottom: 2px solid var(--gold-lift); transform: rotate(45deg); transition: transform .2s ease; }
+.nav-dd-menu, .nav-dd-sub-menu { direction: rtl; text-align: right; }
 .site-nav .nav-dd-menu a, .nav-dd-label { display: block; text-decoration: none; text-align: right; }
 .nav-dd-label { cursor: pointer; }
 .nav-dd-label::after { content: ""; width: 7px; height: 7px; margin-top: -4px; flex: none; border-right: 2px solid var(--gold); border-bottom: 2px solid var(--gold); transform: rotate(45deg); transition: transform .2s ease; }
@@ -1604,10 +1605,10 @@ a.up-more:hover { text-decoration: underline; }
   .nav-dd:hover .nav-dd-top::after, .nav-dd:focus-within .nav-dd-top::after { transform: rotate(225deg) translate(-3px, -3px); }
   .site-nav .nav-dd-menu a { padding: 11px 16px; border: 0; border-radius: 10px; white-space: nowrap; font-size: 15px; font-weight: 500; color: #14336e; }
   .site-nav .nav-dd-menu a:hover, .site-nav .nav-dd-menu a:focus-visible { color: #0a1f4d; background: #f6efdf; }
-  .nav-dd-label { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 11px 16px; border-radius: 10px; font-size: 15px; font-weight: 500; color: #14336e; white-space: nowrap; outline: 0; }
+  .nav-dd-label { display: flex; align-items: center; justify-content: flex-start; gap: 10px; padding: 11px 16px; border-radius: 10px; font-size: 15px; font-weight: 500; color: #14336e; white-space: nowrap; outline: 0; }
   .nav-dd-sub:hover .nav-dd-label, .nav-dd-label:focus-visible { color: #0a1f4d; background: #f6efdf; }
   /* שדרוגים: נפתחים בריחוף, באותו כרטיס. height ולא display - כדי שרוחב הכרטיס לא יקפוץ */
-  .nav-dd-sub-menu { max-height: 0; overflow: hidden; visibility: hidden; padding-right: 14px; transition: max-height .22s ease, visibility .22s; }
+  .nav-dd-sub-menu { max-height: 0; overflow: hidden; visibility: hidden; padding-right: 0; transition: max-height .22s ease, visibility .22s; }
   .nav-dd-sub:hover .nav-dd-sub-menu, .nav-dd-sub:focus-within .nav-dd-sub-menu { max-height: 220px; visibility: visible; }
   .site-nav .nav-dd-sub-menu a { font-size: 14.5px; }
   .nav-dd-sub:hover .nav-dd-label::after, .nav-dd-sub:focus-within .nav-dd-label::after { transform: rotate(225deg); margin-top: 4px; }
@@ -1623,8 +1624,8 @@ a.up-more:hover { text-decoration: underline; }
   .nav-dd.dd-open .nav-dd-menu { display: block; }
   .site-nav .nav-dd-menu a { padding: 12px 0; font-size: 15.5px; line-height: 1.4; white-space: normal; border-bottom: 1px solid rgba(244,239,226,.12); }
   .site-nav .nav-dd-menu > a:last-child, .site-nav .nav-dd-sub-menu a:last-child { border-bottom: 0; }
-  .nav-dd-label { display: flex; align-items: center; justify-content: space-between; padding: 12px 0; font-size: 15.5px; font-weight: 500; color: var(--cream); outline: 0; }
-  .nav-dd-sub-menu { display: none; padding-right: 14px; }
+  .nav-dd-label { display: flex; align-items: center; justify-content: flex-start; gap: 10px; padding: 12px 0; font-size: 15.5px; font-weight: 500; color: var(--cream); outline: 0; }
+  .nav-dd-sub-menu { display: none; padding-right: 0; }
   .nav-dd-sub.sub-open .nav-dd-sub-menu { display: block; }
   .nav-dd-sub.sub-open .nav-dd-label { color: var(--gold-lift); }
   .nav-dd-sub.sub-open .nav-dd-label::after { transform: rotate(225deg); margin-top: 4px; }
