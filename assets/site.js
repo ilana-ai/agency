@@ -4,7 +4,20 @@
   var nav = document.getElementById('site-nav');
   if (!toggle || !nav) return;
 
+  /* תת-תפריטים: במובייל סגורים, ולחיצה על הכותרת פותחת וסוגרת במקום לנווט */
+  var dds = nav.querySelectorAll('.nav-dd');
+  var narrow = window.matchMedia('(max-width: 768px)');
+  function setDd(dd, open) {
+    dd.classList.toggle('dd-open', open);
+    var top = dd.querySelector('.nav-dd-top');
+    if (narrow.matches) top.setAttribute('aria-expanded', open ? 'true' : 'false');
+    else top.removeAttribute('aria-expanded');
+  }
+  function closeDds() { Array.prototype.forEach.call(dds, function (d) { setDd(d, false); }); }
+  closeDds();
+
   function setOpen(open) {
+    closeDds();
     nav.classList.toggle('open', open);
     toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
   }
@@ -15,6 +28,14 @@
 
   /* לחיצה על קישור סוגרת את התפריט */
   nav.addEventListener('click', function (e) {
+    var top = e.target.closest ? e.target.closest('.nav-dd-top') : null;
+    if (top && narrow.matches) {
+      e.preventDefault();
+      var dd = top.parentNode, was = dd.classList.contains('dd-open');
+      closeDds();
+      setDd(dd, !was);
+      return;
+    }
     if (e.target.tagName === 'A') setOpen(false);
   });
 
