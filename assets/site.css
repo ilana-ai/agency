@@ -1227,6 +1227,9 @@ body.has-snap { padding-bottom: var(--snap-h, 72px); }   /* המחלקה היא 
   margin: 0 auto clamp(20px, 2.4vw, 30px);
 }
 
+/* משפט הסיום של דף הבית - שורה אחת במחשב (אילנה, 1.12.2026) */
+@media (min-width: 769px) { .hero .one-line { white-space: nowrap; width: max-content; max-width: none; position: relative; right: 50%; transform: translateX(50%); margin-inline: 0; font-size: min(32px, 3.2vw); } }
+
 /* כרטיסי השירותים */
 .svc-ico { display: block; font-size: 26px; line-height: 1; margin-bottom: 12px; }
 .sec-dark .card h3 { color: var(--cream); }
