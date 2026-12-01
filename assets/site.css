@@ -1609,3 +1609,6 @@ a.up-more:hover { text-decoration: underline; }
   .site-nav .nav-dd-menu a, .nav-dd-label { padding: 11px 0; font-size: 15px; white-space: normal; border-bottom: 1px solid rgba(244,239,226,.09); }
   .nav-dd-label { color: var(--gold-lift); }
 }
+
+/* חלון צר: אין מקום לתת-תפריט בצד, אז הוא נפתח מתחת (1.12.2026) */
+@media (min-width: 769px) and (max-width: 900px) { .nav-dd-sub-menu { position: static; min-width: 0; padding: 0 14px 0 0; background: none; border: 0; box-shadow: none; } }
