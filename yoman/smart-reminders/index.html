@@ -4,14 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>רצף תזכורות חכם · ilana-ai agency</title>
-  <meta name="description" content="שדרוג למערכת היומן החכמה: תזכורת בוואטסאפ עם כפתורים, שממשיכה לבד לפי מה שהלקוח עונה." />
+  <meta name="description" content="שדרוג למערכת היומן החכמה: תזכורת בוואטסאפ עם כפתורים, שממשיכה לבד לפי מה שהלקוח עונה, יודעת מה מותר בפגישה בתשלום, ומעדכנת אתכם על כל שינוי." />
   <link rel="canonical" href="https://ilana-ai.agency/yoman/smart-reminders/" />
   <!-- ===== תצוגה מקדימה כששולחים קישור (וואטסאפ, פייסבוק) ===== -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="ilana-ai agency" />
   <meta property="og:locale" content="he_IL" />
   <meta property="og:title" content="רצף תזכורות חכם · ilana-ai agency" />
-  <meta property="og:description" content="שדרוג למערכת היומן החכמה: תזכורת בוואטסאפ עם כפתורים, שממשיכה לבד לפי מה שהלקוח עונה." />
+  <meta property="og:description" content="שדרוג למערכת היומן החכמה: תזכורת בוואטסאפ עם כפתורים, שממשיכה לבד לפי מה שהלקוח עונה, יודעת מה מותר בפגישה בתשלום, ומעדכנת אתכם על כל שינוי." />
   <meta property="og:url" content="https://ilana-ai.agency/yoman/smart-reminders/" />
   <meta property="og:image" content="https://ilana-ai.agency/assets/img/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -137,7 +137,8 @@
         </div>
         <figure class="shot" style="max-width:420px"><img src="/assets/img/yoman/wa-seq-b.webp?v=1" width="1040" height="1460" loading="lazy" alt="אחרי הלחיצה על אני אגיע, הלקוח מקבל את הקישור האישי לגוגל-מיט" /></figure>
         <div class="spaced-top">
-          <p>🗓️ <b>"שינוי מועד"</b> - הוא מקבל קישור לעמוד הקביעה שלכם ובוחר מועד אחר. <b>הפגישה מתעדכנת בכל מקום,</b> גם ביומן הגוגל שלכם, ואתם מקבלים הודעה על השינוי.</p>
+          <p>🗓️ <b>"שינוי מועד"</b> - הוא מקבל קישור לעמוד הקביעה שלכם, ומזיז את אותה פגישה למועד אחר. <b>השעה הקודמת נפתחת לבד לאחרים, הפגישה מתעדכנת בכל מקום,</b> גם ביומן הגוגל שלכם, ואתם מקבלים הודעה על השינוי.</p>
+          <p style="font-size:15px">(ואם זו פגישה בתשלום שכבר עבר המועד להזיז אותה, זה עובד אחרת. תכף תראו איך 👇)</p>
         </div>
         <div class="shot-head shot-head-sm">
           <h4 class="feat-sub">ובלחיצה על "שינוי מועד" - זו ההודעה שמקבל</h4>
@@ -145,6 +146,7 @@
         <figure class="shot" style="max-width:420px"><img src="/assets/img/yoman/wa-seq-c.webp?v=1" width="1040" height="1460" loading="lazy" alt="אחרי הלחיצה על שינוי מועד, הלקוח מקבל קישור לעמוד הקביעה" /></figure>
         <div class="spaced-top">
           <p>❌ <b>"לבטל פגישה"</b> - הוא מתבקש לאשר את הביטול. אישר? <b>הפגישה מתבטלת, השעה נפתחת לאחרים,</b> ואתם מקבלים הודעה.</p>
+          <p style="font-size:15px">(זה בפגישה חינמית. פגישה בתשלום אף פעם לא מתבטלת לבד, וגם על זה ממש פה למטה 👇)</p>
         </div>
         <div class="shot-head shot-head-sm">
           <h4 class="feat-sub">ובלחיצה על "לבטל פגישה" - זו ההודעה שמקבל</h4>
@@ -156,6 +158,53 @@
     <section class="sec sec-band">
       <div class="wrap-wide feat">
         <div>
+          <span class="svc-ico" aria-hidden="true">💳</span>
+          <h3 id="paid">פגישה בתשלום? הרצף יודע מה מותר ומה לא</h3>
+          <p><b>פה זה כבר נוגע בכסף, ולכן אסור שמערכת תחליט לבד מה שבא לה.</b></p>
+          <p>אז לכל סוג פגישה ביומן שלכם יש שתי הגדרות פשוטות: <b>האם היא בתשלום, ועד כמה זמן לפני הפגישה עוד אפשר להזיז אותה.</b> למשל תמיד, או עד 48 שעות לפני, או עד שבוע לפני.</p>
+          <p>ומשם הרצף כבר יודע לבד מה לעשות:</p>
+          <ul class="ask-list">
+            <li>🆓 <b>פגישה חינמית, או פגישה בתשלום שעוד מותר להזיז</b> - הלקוח לוחץ "שינוי מועד", מקבל קישור, ומזיז את אותה פגישה בעצמו. השעה הקודמת נפתחת לבד לאחרים.</li>
+            <li>⏰ <b>פגישה בתשלום שכבר עבר המועד להזיז אותה</b> - הלקוח לא מקבל קישור. הוא מקבל הודעה מנומסת שלפי התקנון כבר אי אפשר להזיז אותה, ושהבקשה שלו עברה אליכם ותחזרו אליו עם תשובה. <b>ואתם מקבלים על זה הודעה בוואטסאפ, מיד.</b></li>
+            <li>💸 <b>ביטול של פגישה בתשלום - אף פעם לא קורה לבד.</b> כי מי מחליט מה קורה עם הכסף? אתם, ולא מערכת. אז הבקשה עוברת אליכם, והפגישה נשארת ביומן עד שתחליטו.</li>
+          </ul>
+          <p><b style="color:#8a6414">וככה אתם לא צריכים להיות אלה שאומרים ללקוח "לא".</b> התקנון כבר אומר את זה בשבילכם, בנימוס, ואתם רק מחליטים מה עושים הלאה 🙂</p>
+          <p><b>ואת ההגדרות האלה אתם לא צריכים לסדר בעצמכם.</b> אילנה מגדירה אותן בשבילכם בהקמה, לכל סוג פגישה.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec bg-light">
+      <div class="wrap-wide feat">
+        <div>
+          <span class="svc-ico" aria-hidden="true">🙋</span>
+          <h3 id="gone">ביקש להזיז או לבטל, ואז נעלם?</h3>
+          <p>זה קורה המון. הלקוח לוחץ "שינוי מועד", מקבל את הקישור, ו... לא בוחר כלום. או לוחץ "לבטל פגישה" ולא מאשר את הביטול.</p>
+          <p><b>ואז אתם תקועים באמצע:</b> הפגישה עדיין ביומן, אבל אתם לא באמת יודעים אם הוא מגיע או לא.</p>
+          <p><b style="color:#8a6414">אז הרצף פשוט לא שוכח אותו.</b> שעה וחצי אחר כך הוא מקבל הודעה עדינה אחת, ששואלת מה הוא מעדיף: <b>לקבל שוב את הקישור, להשאיר את המועד שכבר קבע, או לבטל.</b></p>
+          <p>וזה <b>רק פעם אחת, רק בשעות שבהן הרצף שולח הודעות, ואף פעם לא בשבת.</b> ואם בינתיים הוא כבר הזיז או ביטל, ההודעה פשוט לא יוצאת.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec-band">
+      <div class="wrap-wide feat">
+        <div>
+          <span class="svc-ico" aria-hidden="true">✍️</span>
+          <h3 id="words">ומה אם הלקוח כותב, במקום ללחוץ?</h3>
+          <p>כי תמיד יש את מי שלא לוחץ על הכפתורים, אלא כותב "אפשר להזיז לחמישי?" או "אני אאחר קצת". אז מה קורה איתו?</p>
+          <ul class="ask-list">
+            <li>🤖 <b>אם יש לכם מזכירת AI</b> - היא מבינה מה הוא כתב, ועושה בדיוק את מה שצריך. מאשרת, שולחת קישור להזזה, או מבטלת.</li>
+            <li>🔘 <b>ואם אין לכם מזכירה</b> - הלקוח מקבל הודעה קצרה שמבקשת ממנו לענות דרך הכפתורים, <b>ומה שהוא כתב עובר אליכם לוואטסאפ,</b> כדי שתוכלו לחזור אליו.</li>
+          </ul>
+          <p><b>ככה שום שאלה של לקוח לא נופלת בין הכיסאות,</b> גם כשהוא לא עשה בדיוק מה שביקשו ממנו.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec bg-light">
+      <div class="wrap-wide feat">
+        <div>
           <span class="svc-ico" aria-hidden="true">⏳</span>
           <h3 id="no-answer">ומה עושים עם לקוח או ליד שלא עונה האם יגיע?</h3>
           <p>1️⃣ <b>אחרי 3 שעות</b> - הודעת מעקב קצרה.</p>
@@ -163,12 +212,47 @@
           <p>3️⃣ <b style="color:#8a6414">ואם עדיין אין תשובה - הפגישה מתבטלת לבד, השעה נפתחת לאחרים, ואתם מקבלים הודעה.</b></p>
           <p>⏱️ <b>אלה הזמנים שאני ממליצה עליהם, והם כבר מוגדרים.</b> רוצים זמנים אחרים? אתם בוחרים בהגדרות מתי יוצאים המעקב והאזהרה, והביטול תמיד שעה אחרי האזהרה.</p>
           <p><b>לא רוצים ביטול אוטומטי בכלל?</b> גם זו אפשרות. ואז לקוח שלא ענה מקבל רק את הודעת המעקב, והפגישה פשוט נשארת ביומן.</p>
-          <p>בשבת לא נשלח כלום, וביום שישי הרצף מקדים, כדי שהכל ייסגר לפני שבת.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec-band">
+      <div class="wrap-wide feat">
+        <div>
+          <span class="svc-ico" aria-hidden="true">🕯️</span>
+          <h3 id="shabbat">ומה עם שבת?</h3>
+          <p><b>הרצף עצמו לא שולח כלום בשבת.</b> לא תזכורת, לא מעקב ולא ביטול. וביום שישי הוא מקדים, כדי שהכל ייסגר לפני שבת.</p>
+          <p>אבל מה קורה כשהלקוח הוא זה שכותב או לוחץ בשבת? <b style="color:#8a6414">פה אתם מחליטים,</b> ויש שלוש אפשרויות:</p>
+          <ul class="ask-list">
+            <li>⚡ <b>לענות לו מיד,</b> גם בשבת.</li>
+            <li>🌙 <b>לחכות למוצאי שבת.</b></li>
+            <li>☀️ <b>לחכות ליום ראשון,</b> בשעה שאתם בוחרים.</li>
+          </ul>
+          <p><b>ואם בחרתם לחכות - שום דבר לא הולך לאיבוד.</b> כל מה שהלקוח כתב או לחץ מחכה בצד, ובשעה שבחרתם הוא מטופל בדיוק כאילו הגיע באותו רגע.</p>
         </div>
       </div>
     </section>
 
     <section class="sec bg-light">
+      <div class="wrap-wide feat">
+        <div>
+          <span class="svc-ico" aria-hidden="true">📲</span>
+          <h3 id="know">ואתם תמיד יודעים מה קורה</h3>
+          <p>הרצף עושה את העבודה לבד, אבל לא מאחורי הגב שלכם. <b>בכל פעם שקורה משהו שחשוב שתדעו, מגיעה אליכם הודעה לוואטסאפ:</b></p>
+          <ul class="ask-list">
+            <li>🗓️ לקוח הזיז פגישה</li>
+            <li>❌ לקוח ביטל פגישה</li>
+            <li>⏳ פגישה התבטלה כי הלקוח לא ענה</li>
+            <li>💳 לקוח ביקש להזיז או לבטל פגישה בתשלום, וזה מחכה להחלטה שלכם</li>
+            <li>✍️ לקוח כתב משהו במילים, ומה שהוא כתב מגיע אליכם</li>
+            <li>⌛ כבר היה מאוחר מדי לבדוק עם לקוח מה הוא מחליט</li>
+          </ul>
+          <p><b style="color:#8a6414">ככה אתם לא צריכים להיכנס למערכת ולבדוק מה התבטל ומה זז.</b> המידע פשוט מגיע אליכם לטלפון.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec sec-band">
       <div class="wrap-wide feat">
         <div>
           <span class="svc-ico" aria-hidden="true">🔘</span>
@@ -180,6 +264,7 @@
           </ul>
           <p><b style="color:#8a6414">בדיוק בשביל זה יש מתג כיבוי בהגדרות.</b> מכבים את הרצף לזמן מה, <b>בלי לבטל את השדרוג.</b> כל עוד הוא כבוי, הלקוחות מקבלים תזכורת אחת רגילה, בלי כפתורים ובלי ביטול אוטומטי.</p>
           <p>מדליקים שוב - <b>והכל חוזר כמו קודם,</b> עם אותם נוסחים, בלי הקמה מחדש ובלי שום עבודה מצדכם.</p>
+          <p><b>וגם ההדלקה עצמה פשוטה, מדליקים במהלך אחד.</b> והמערכת לא תיתן להדליק את הרצף בלי מספר טלפון שאליו יגיעו ההודעות אליכם. ככה הוא אף פעם לא רץ חצי מוגדר, בלי שאתם יודעים מה קורה.</p>
         </div>
         <div class="shot-head shot-head-sm">
           <h4 class="feat-sub">ככה זה נראה בהגדרות</h4>
@@ -188,7 +273,7 @@
       </div>
     </section>
 
-    <section class="sec sec-band">
+    <section class="sec bg-light">
       <div class="wrap-wide feat">
         <div>
           <span class="svc-ico" aria-hidden="true">🛠️</span>
@@ -203,7 +288,7 @@
       </div>
     </section>
 
-    <section class="sec bg-light">
+    <section class="sec sec-band">
       <div class="wrap" style="text-align:center">
         <h2 id="price" style="color:#A87D27">כמה עולה רצף התזכורות החכם?</h2>
         <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:16px;margin:14px auto 12px"><div style="flex:1 1 240px;max-width:300px;padding:18px 20px;border:1.5px solid #d9dee8;border-radius:16px;background:#fff"><p style="margin:0 0 4px;font-weight:800;color:#8a6414">🛠️ עושים לבד</p><p style="font-size:clamp(22px,2.6vw,30px);font-weight:800;color:var(--navy);margin:0 0 4px">599 ש"ח</p><p style="margin:0;font-size:15px">סרטון הסבר בתוך המערכת, והנוסחים של אילנה מוכנים בתיבות</p></div><div style="flex:1 1 240px;max-width:300px;padding:18px 20px;border:1.5px solid #d9dee8;border-radius:16px;background:#fff"><p style="margin:0 0 4px;font-weight:800;color:#8a6414">🤝 אילנה עושה הכל</p><p style="font-size:clamp(22px,2.6vw,30px);font-weight:800;color:var(--navy);margin:0 0 4px">980 ש"ח</p><p style="margin:0;font-size:15px">שיחת אפיון בזום, אילנה כותבת את ההודעות ומקימה הכל</p></div></div>
