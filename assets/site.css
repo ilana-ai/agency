@@ -1654,3 +1654,7 @@ a.up-more:hover { text-decoration: underline; }
 .ilana-quote .ilana-quote-open { font-weight: 800; color: var(--navy); font-size: clamp(18px, 2vw, 21px); }
 .ilana-quote cite { display: block; margin-top: 6px; font-style: normal; font-weight: 700; color: #8A6A1F; }
 .ilana-quote cite::before { content: "- "; }
+
+/* עמוד הסוכנים: שמות הסוכנים מתחת לכותרת של כל כרטיס (14.12.2026) */
+.agent-names { display: inline-block; margin: 2px 0 12px; padding: 7px 14px; border-radius: 14px; background: rgba(226,190,94,.16); border: 1px solid rgba(181,131,42,.45); color: #6B4F12; font-size: clamp(14px, 1.5vw, 15.5px); line-height: 1.6; }
+.agent-names b { color: var(--navy); }
