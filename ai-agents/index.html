@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/site.css?v=20261214a" />
+  <link rel="stylesheet" href="/assets/site.css?v=20261215a" />
   <script>try{var c=localStorage.getItem('crmTocClosed');if(c==='1'||(c===null&&innerWidth<1440))document.documentElement.classList.remove('toc-open')}catch(e){}</script>
   <style>
     .hero-devices.tasks-shot{--w:min(600px,100%);border-radius:16px;overflow:hidden;border:1px solid rgba(200,154,60,.55);box-shadow:0 18px 44px rgba(10,31,77,.28)}
@@ -121,20 +121,142 @@
       </div>
     </section>
 
-    <section class="sec bg-light" style="padding-top:clamp(40px,5vw,72px)">
+    <section class="sec sec-band idea-gen" style="padding-top:clamp(40px,5vw,72px)">
       <div class="wrap">
-        <h2 id="pain">מוכר לך?</h2>
-        <ul class="ask-list">
-          <li><a href="#follow" style="color:inherit;text-decoration:none;display:block">📞 <b>לזכור למי צריך לחזור,</b> כשהפרטים מפוזרים בין הוואטסאפ, האקסל והראש. <span style="color:#8a6414">←</span></a></li>
-          <li><a href="#leads" style="color:inherit;text-decoration:none;display:block">✍️ <b>להעתיק ידנית כל פנייה חדשה</b> מהוואטסאפ, מהטופס או מדף הנחיתה לאקסלים או לפתקים. <span style="color:#8a6414">←</span></a></li>
-          <li><a href="#payments" style="color:inherit;text-decoration:none;display:block">💸 <b>לבדוק מי עוד לא שילם,</b> ולהזכיר לו שוב ושוב. <span style="color:#8a6414">←</span></a></li>
-          <li><a href="#quotes" style="color:inherit;text-decoration:none;display:block">📄 <b>להכין כל פעם מחדש הצעת מחיר,</b> לשלוח הצעות והסכמים, ולבדוק מי חתם ומי לא חזר. <span style="color:#8a6414">←</span></a></li>
-          <li><a href="#tasks" style="color:inherit;text-decoration:none;display:block">✅ <b>לעקוב אחרי כל המשימות</b> של הלקוחות ושל העסק, ולזכור לחזור לכל מי שביקש "תחזור אליי אחר כך". <span style="color:#8a6414">←</span></a></li>
-        </ul>
-        <p style="font-size:.95em;color:#5b6475">👆 לחיצה על מה שהכי מוכר לך - מקפיצה ישר להסבר איך זה נפתר.</p>
-        <p>וכל דבר כזה נראה קטן, אבל ביחד זה שעות של עבודה בכל שבוע.</p>
+        <h2 id="ideas" style="text-align:center">מחולל הרעיונות</h2>
+        <p class="idea-sub">רשמו מה העסק שלכם עושה - וקבלו רעיונות לסוכני AI ומערכות שמתאימות הכי לעסק מהסוג שלכם!</p>
+        <form class="idea-form" id="idea-form" autocomplete="off">
+          <label for="idea-input" class="sr-only">מה העסק עושה?</label>
+          <input id="idea-input" type="text" maxlength="120" placeholder="למשל: מטפלת רגשית">
+          <button type="submit" class="btn btn-gold">לרעיונות לעסק שלי ✨</button>
+        </form>
+        <p class="idea-ex-title">דוגמאות לעסקים:</p>
+        <div class="idea-ex" id="idea-ex">
+          <button type="button">מאפרת</button><button type="button">עסק לליווי עסקי</button><button type="button">בית ספר לקונדיטוריה</button><button type="button">מטפלת רגשית</button><button type="button">מתווך נדל"ן</button><button type="button">סטודיו לפילאטיס</button><button type="button">מרפאת שיניים</button><button type="button">עסק לניקוי שטיחים</button>
+        </div>
+        <div id="idea-out" aria-live="polite"></div>
+        <div class="idea-all-row"><button type="button" class="btn btn-ghost" id="idea-all">להראות את כל הסוכנים והמערכות</button></div>
       </div>
     </section>
+
+    <section class="sec bg-light" style="padding-block:clamp(26px,3.4vw,44px)">
+      <div class="wrap" style="text-align:center">
+        <p style="margin:0;font-size:clamp(17px,1.7vw,20px)"><b>ובהמשך העמוד מחכה לך הרשימה המלאה</b> של כל הסוכנים והמערכות שאילנה בונה בסוכנות, עם הסבר על כל אחד מהם 👇</p>
+      </div>
+    </section>
+
+    <script>
+    (function(){
+      var A={
+        secretary:['💬','מזכירת AI בוואטסאפ','עונה ללידים וללקוחות 24/7, גם על כל השאלות שחוזרות שוב ושוב.','/mazkirat-ai/'],
+        existing:['📞','מזכירת AI ללקוחות הקיימים','עונה לבד ללקוחות איפה עומד הטיפול שלהם, מה עוד חסר ומתי הפגישה הבאה.','/mazkirat-ai/'],
+        calendar:['📅','יומן חכם לתורים ופגישות','הלקוחות קובעים לבד לפי הזמנים הפנויים, והתזכורת יוצאת לבד יום לפני.','/yoman/'],
+        reminders:['🔔','רצף תזכורות חכם','כבר יום לפני יודעים אם התור מתקיים, נדחה או בוטל - בלי להתקשר לאף אחד.','/yoman/smart-reminders/'],
+        assistant:['🤖','מזכירת משימות אישית בוואטסאפ','מקליטים לה מה לזכור, והיא שולחת תזכורת בדיוק בזמן, עם השם והמספר.','/mazkirat-mesimot/'],
+        tasks:['✅','מערכת לניהול משימות','כל המשימות שלך ושל הצוות במקום אחד, עם פרויקטים, משימות חוזרות וצבעים לפי דחיפות.','/mesimot/'],
+        morning:['☀️','תדריך בוקר בוואטסאפ','כל בוקר מגיעה הודעה עם המשימות הכי דחופות של היום.','#tasks'],
+        leads:['📩','לידים שנכנסים לבד','כל פנייה מהטופס, מדף הנחיתה או מהוואטסאפ נכנסת לבד לגיליון, עם המקור שלה.','#leads'],
+        tracking:['🗂️','מעקב לידים בגיליון','מסמנים "לא ענה", ולמחרת מגיעה הודעה עם כל מי שצריך לחזור אליו.','#follow'],
+        noanswer:['🔥','סוכן AI ללידים שלא ענו','כותב בוואטסאפ למי שלא ענה, כדי שיחזור ויצור קשר בעצמו.','#follow'],
+        missed:['☎️','סוכן לשיחות שלא נענו','מי שהתקשר ולא נענה מקבל הודעה בוואטסאפ, ומזכירת ה-AI ממשיכה איתו.','#missed-calls'],
+        payments:['💸','מזכירת AI לגבייה וחשבוניות','מזכירה לבד למי שעוד לא שילם, ומכינה חשבונית ושולחת אחרי האישור שלך.','#payments'],
+        cards:['🎟️','מעקב כרטיסיות וחבילות','יודע כמה שיעורים או אימונים נשארו לכל אחד, ומזכיר לחדש לפני שזה נגמר.','#payments'],
+        collector:['🧾','סוכן שאוסף חשבוניות מהמייל','אוסף את החשבוניות על ההוצאות של העסק, ושולח לבד לרואה החשבון.','#payments'],
+        quotes:['📝','סוכן הצעות מחיר','בונה לבד הצעת מחיר לכל לקוח, ושולח לו אותה לטלפון.','#quotes'],
+        contracts:['✍️','סוכן הסכמים','בונה הסכם לכל לקוח, שולח לחתימה בטלפון, ומחזיר אותו אליך חתום.','#quotes'],
+        email:['📧','סוכן מיילים','קורא את המיילים שנכנסים, ממיין אותם וכותב טיוטת תשובה לכל אחד.','#email'],
+        meetings:['🎙️','סוכן תמלול וסיכום שיחות','כל שיחה בזום או בטלפון מתומללת ומסוכמת לבד.','#meetings'],
+        weekly:['📊','סיכום שבועי לוואטסאפ','כמה טיפולים, ביטולים או מכירות היו לכל עובד השבוע - בלי לשאול אף אחד.','#team'],
+        dashboard:['👀','דשבורד יעילות העובדים','רואים במסך אחד כמה לידים, משימות פתוחות ומכירות יש לכל עובד.','#team'],
+        winback:['🔁','סוכן שמחזיר לקוחות','כותב ללקוחות שלא היו הרבה זמן, ומזכיר לבד כשמגיע הזמן לטיפול הבא.','#winback'],
+        match:['🔎','סוכן ההתאמות למתווכים','נכנס נכס חדש? הסוכן מוצא לבד את כל מי שהנכס מתאים לו.','#realtors'],
+        ads:['🏠','סוכן שכותב מודעות','מודעה לכל נכס - בלי לשבת ולכתוב.','#realtors'],
+        signup:['🧘','הרשמה לשיעורים בוואטסאפ','כותבים למזכירת ה-AI לאיזה שיעור רוצים להירשם, והיא בודקת אם נשאר מקום ורושמת.',null,'והיא מעדכנת לבד את האקסל או את מערכת השעות שלך. מישהי ביטלה? המקום מתפנה לבד, והמזכירה יכולה להציע אותו למישהי אחרת. ואם רוצים, על כל הרשמה וכל ביטול מגיעה אליך הודעה לוואטסאפ.'],
+        materials:['📂','חומרים ואישורים מהלקוחות','יודעת מה הדד-ליין של כל לקוח לחומרים ולאישורים, ומזכירה לו לבד בוואטסאפ.',null,'ככה העבודה לא נתקעת רק כי לא הגיע חומר או אישור. ואם גם אחרי כמה תזכורות זה עדיין לא הגיע, נפתחת משימה לעובד שמטפל בלקוח, או שמגיעה אליך הודעה - מה שמתאים לך.'],
+        bridal:['💍','"התאריך שלי פנוי?" ושמירה עם מקדמה','מזכירת ה-AI בודקת ביומן ועונה לכלה מיד - גם בשתיים בלילה.',null,'ואם היא רוצה לסגור, המזכירה שולחת לה לבד את פרטי התשלום של המקדמה, והתאריך נחסם ביומן רק אחרי שאישרת שהמקדמה נכנסה. ומי שעוד לא שילמה מקבלת תזכורת נעימה בוואטסאפ.'],
+        sites:['🌐','אתרים ודפי נחיתה','דפי נחיתה, דפי מכירה ואתרי תדמית - שמתחברים לכל מה שעובד מאחור.','#sites']
+      };
+      var T={
+        coach:['secretary','calendar','assistant','leads','payments','contracts','collector','noanswer'],
+        repair:['secretary','calendar','missed','assistant','collector'],
+        repairTeam:['secretary','calendar','missed','assistant','tasks','collector'],
+        studio:['secretary','signup','cards','assistant','leads','collector','noanswer'],
+        fitness:['secretary','cards','calendar','assistant','payments','leads','collector','noanswer'],
+        college:['secretary','meetings','dashboard','calendar','tasks','payments','contracts','leads','email'],
+        course:['secretary','payments','contracts','assistant','leads','collector','noanswer'],
+        ops:['secretary','existing','tasks','assistant','calendar','payments','contracts','leads','email'],
+        retainerTeam:['secretary','materials','tasks','assistant','quotes','contracts','payments','leads','collector','email'],
+        retainerSolo:['secretary','materials','tasks','assistant','quotes','contracts','payments','meetings','leads','collector'],
+        clinic:['secretary','calendar','tracking','noanswer','assistant','weekly','payments','collector'],
+        beauty:['secretary','calendar','leads','payments','assistant','winback','quotes','collector','noanswer'],
+        dental:['secretary','calendar','reminders','quotes','assistant','winback','weekly','collector','noanswer'],
+        project:['secretary','calendar','quotes','contracts','materials','assistant','payments','meetings','leads','collector','noanswer'],
+        bridal:['secretary','calendar','bridal','assistant','payments','leads','collector','noanswer'],
+        realtor:['secretary','match','ads','assistant','payments','leads','collector','noanswer'],
+        general:['secretary','calendar','assistant','leads','payments','noanswer']
+      };
+      var K=[
+        ['realtor',['נדלן','מתווכ','תיווך','נכסים','דירות']],
+        ['dental',['שיניים','שיננית','אורתודונט']],
+        ['bridal',['מאפר','איפור','כלות']],
+        ['college',['מכללה','אקדמי','נציגי מכירות','מוקד מכירות']],
+        ['retainer',['ליווי עסקי','ייעוץ עסקי','יועץ עסקי','יועצת עסקית','מנטור עסקי','שיווק','סושיאל','קמפיינ','ממומן','פרסום','דיגיטל','ניהול רשתות','סוכנות','קופירייט','ליווי חודשי','ריטיינר']],
+        ['ops',['עורך דין','עורכת דין','עורכי דין','משרד עורכי','ביטוח','משכנתא','פנסי','רואה חשבון','רואת חשבון','רואי חשבון','הנהלת חשבונות','מנהלת חשבונות','יועץ מס','יועצת מס','לוגיסטיק','הובלות','שיפוץ','קבלן']],
+        ['studio',['יוגה','פילאטיס','ריקוד','מחול','אגרוף','ספינינג','זומבה','קרב מגע','חוג','שיעורים קבוצתיים','בלט']],
+        ['fitness',['כושר','טריינר','קרוספיט','אימוני כושר','מאמן ריצה','ריצה']],
+        ['repair',['טכנאי','אינסטלטור','שרברב','חשמלאי','מזגנ','ניקוי','ניקיון','שטיח','ספות','הדברה','מנעולן','תיקון','תיקונים','גינון','גנן','מוסך','אלומיניום','דודי שמש','מוביל']],
+        ['course',['בית ספר','ביהס','קורס','סדנ','מורה','מורים','שיעורים פרטיים','הדרכ','לימוד','קונדיטור','אפיה','בישול']],
+        ['clinic',['קליניקה','מרכז טיפולי','מכון','פיזיותרפ','כירופרקט','וטרינר','מרפאה','מרפאת']],
+        ['coach',['רגשי','רגשית','פסיכו','מאמנת','מאמן','קואצ','זוגי','הורות','הורים','nlp','מנטור','נטורופת','הומאופת','דיקור','רפלקסולוג','תזונ','דיאטנ','הילינג','טארוט','אסטרולוג','קלינאי','ריפוי בעיסוק','יועצת','יועץ','ליווי']],
+        ['beauty',['קוסמטיק','ציפורנ','מניקור','פדיקור','גבות','ריסים','הסרת שיער','לייזר','עיסוי','מעסה','טיפוח','ספא','מספרה','ספרית','שיער','מיקרובליידינג','מטפלת','מטפל','טיפולי']],
+        ['project',['עיצוב','מעצב','צלם','צילום','אדריכל','הפקה','הפקות','אירועים','בניית אתרים','אתרים','מתכנת','פיתוח','תרגום','מתרגמ','וידאו','מיתוג','תקליטן','נגר']]
+      ];
+      var TEAM=/צוות|עובדימ|עובדות|מטפלות|מטפלימ|נציגימ|סניפימ|עובד |עובדת /; /* אחרי norm: אותיות סופיות הופכות לרגילות */
+      var FIN={'ם':'מ','ן':'נ','ץ':'צ','ף':'פ','ך':'כ'};
+      function norm(s){return (s||'').toLowerCase().replace(/["'״׳`]/g,'').replace(/[םןץףך]/g,function(c){return FIN[c];}).replace(/\s+/g,' ').trim();}
+      function classify(s){
+        var n=norm(s); if(!n) return null;
+        for(var i=0;i<K.length;i++){for(var j=0;j<K[i][1].length;j++){if(n.indexOf(norm(K[i][1][j]))>-1){
+          var k=K[i][0], team=TEAM.test(n);
+          if(k==='repair') return team?'repairTeam':'repair';
+          if(k==='retainer') return team?'retainerTeam':'retainerSolo';
+          if((k==='beauty'||k==='coach')&&team) return 'clinic';
+          return k;}}}
+        return 'general';
+      }
+      function tile(id){
+        var a=A[id], el;
+        if(a[3]){el=document.createElement('a');el.href=a[3];el.className='idea-tile';}
+        else{el=document.createElement('div');el.className='idea-tile';}
+        el.innerHTML='<span class="idea-ico" aria-hidden="true">'+a[0]+'</span><b class="idea-t">'+a[1]+'</b><span class="idea-d">'+a[2]+'</span>'+
+          (a[3]?'<span class="idea-more">לפרטים נוספים ←</span>':'<span class="idea-extra" hidden>'+a[4]+'</span><button type="button" class="idea-more">לפרטים נוספים ↓</button>');
+        if(!a[3]){var bt=el.querySelector('button'),ex=el.querySelector('.idea-extra');bt.addEventListener('click',function(){var o=ex.hidden;ex.hidden=!o;bt.textContent=o?'לסגור ↑':'לפרטים נוספים ↓';});}
+        return el;
+      }
+      var out=document.getElementById('idea-out'), inp=document.getElementById('idea-input'), allBtn=document.getElementById('idea-all'), showingAll=false;
+      function render(ids,head,foot){
+        out.innerHTML='';
+        var h=document.createElement('p');h.className='idea-head';h.innerHTML=head;out.appendChild(h);
+        var g=document.createElement('div');g.className='idea-grid';ids.forEach(function(id){g.appendChild(tile(id));});out.appendChild(g);
+        if(foot){var p=document.createElement('p');p.className='idea-foot';p.innerHTML=foot;out.appendChild(p);}
+      }
+      function run(){
+        var k=classify(inp.value); if(!k){inp.focus();return;}
+        showingAll=false; allBtn.textContent='להראות את כל הסוכנים והמערכות';
+        if(k==='general') render(T.general,'עוד לא הכרתי את סוג העסק הזה בדיוק 🙂 אז הנה מה שמתאים <b>כמעט לכל עסק</b> 👇','ובפגישת האפיון אילנה תבנה בדיוק לפי איך שהעסק שלך עובד.');
+        else render(T[k],'<b>הנה הסוכנים והמערכות שהכי מתאימים לעסק מהסוג שלך</b> 👇','וזו רק ההתחלה 🙂 בפגישת האפיון אילנה תבנה בדיוק לפי איך שהעסק שלך עובד.');
+        out.scrollIntoView({behavior:'smooth',block:'start'});
+      }
+      document.getElementById('idea-form').addEventListener('submit',function(e){e.preventDefault();run();});
+      document.getElementById('idea-ex').addEventListener('click',function(e){if(e.target.tagName==='BUTTON'){inp.value=e.target.textContent;run();}});
+      allBtn.addEventListener('click',function(){
+        if(showingAll){out.innerHTML='';showingAll=false;allBtn.textContent='להראות את כל הסוכנים והמערכות';return;}
+        render(Object.keys(A),'<b>כל הסוכנים והמערכות שאילנה בונה</b> 👇',null);
+        showingAll=true; allBtn.textContent='להסתיר את הרשימה';
+        out.scrollIntoView({behavior:'smooth',block:'start'});
+      });
+    })();
+    </script>
 
     <section class="sec sec-band">
       <div class="wrap">
