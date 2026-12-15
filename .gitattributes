@@ -1,0 +1,2 @@
+# hooks run in sh - always LF, also on Windows checkouts (autocrlf=true)
+_hooks/post-commit text eol=lf
