@@ -1,0 +1,16 @@
+#!/bin/sh
+# 🌐 שינוי בעמוד באתר ← אילנית (המזכירה בוואטסאפ) מתעדכנת לבד (שכבה 1 של הטריות, 15.12.2026).
+# קומיט שנגע ב-index.html ← בונה מחדש את העובדות של אילנית מעמודי האתר, בודק, ושולח ל-CRM.
+# כשל ← הודעה ברורה "אילנית לא עודכנה, הנה למה". הקומיט באתר נשאר כמו שהוא בכל מקרה.
+# הפעלה חד-פעמית בכל מחשב: דאבל-קליק על _hooks/setup-hooks.bat (או: git config core.hooksPath _hooks).
+# ⚠️ התיקייה מתחילה ב-"_" ולכן לא מתפרסמת באתר.
+git diff-tree --no-commit-id --name-only -r HEAD | grep -q 'index\.html$' || exit 0
+SYNC="$(git rev-parse --show-toplevel)/../repo/crm/scripts/ilanit-site-sync.py"
+if [ ! -f "$SYNC" ]; then
+  echo "⚠️ אילנית לא עודכנה, הנה למה: אין במחשב הזה את ה-CRM ($SYNC)"
+  exit 0
+fi
+echo "🌐 מעדכנת את אילנית מעמודי האתר..."
+env -u GIT_DIR -u GIT_INDEX_FILE -u GIT_WORK_TREE -u GIT_PREFIX PYTHONIOENCODING=utf-8 python "$SYNC" || \
+  echo "⛔ אילנית לא עודכנה - הסיבה למעלה. לנסות שוב: python \"$SYNC\""
+exit 0
