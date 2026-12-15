@@ -30,7 +30,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/site.css?v=20261215a" />
+  <link rel="stylesheet" href="/assets/site.css?v=20261215b" />
   <script>try{var c=localStorage.getItem('crmTocClosed');if(c==='1'||(c===null&&innerWidth<1440))document.documentElement.classList.remove('toc-open')}catch(e){}</script>
   <style>
     .hero-devices.tasks-shot{--w:min(600px,100%);border-radius:16px;overflow:hidden;border:1px solid rgba(200,154,60,.55);box-shadow:0 18px 44px rgba(10,31,77,.28)}
@@ -130,6 +130,11 @@
           <input id="idea-input" type="text" maxlength="120" placeholder="למשל: מטפלת רגשית">
           <button type="submit" class="btn btn-gold">לרעיונות לעסק שלי ✨</button>
         </form>
+        <div class="idea-team" role="radiogroup" aria-labelledby="idea-team-q">
+          <span id="idea-team-q">האם יש לך צוות?</span>
+          <label><input type="radio" name="idea-team" value="yes"> כן</label>
+          <label><input type="radio" name="idea-team" value="no"> לא</label>
+        </div>
         <p class="idea-ex-title">דוגמאות לעסקים:</p>
         <div class="idea-ex" id="idea-ex">
           <button type="button">מאפרת</button><button type="button">עסק לליווי עסקי</button><button type="button">בית ספר לקונדיטוריה</button><button type="button">מטפלת רגשית</button><button type="button">מתווך נדל"ן</button><button type="button">סטודיו לפילאטיס</button><button type="button">מרפאת שיניים</button><button type="button">עסק לניקוי שטיחים</button>
@@ -217,13 +222,15 @@
       function classify(s){
         var n=norm(s); if(!n) return null;
         for(var i=0;i<K.length;i++){for(var j=0;j<K[i][1].length;j++){if(n.indexOf(norm(K[i][1][j]))>-1){
-          var k=K[i][0], team=TEAM.test(n);
+          var k=K[i][0], sel=teamSel(), team=sel?sel==='yes':TEAM.test(n);
+          if(k==='clinic'&&sel==='no') return 'beauty';
           if(k==='repair') return team?'repairTeam':'repair';
           if(k==='retainer') return team?'retainerTeam':'retainerSolo';
           if((k==='beauty'||k==='coach')&&team) return 'clinic';
           return k;}}}
         return 'general';
       }
+      function teamSel(){var r=document.querySelector('input[name="idea-team"]:checked');return r?r.value:null;}
       function tile(id){
         var a=A[id], el;
         if(a[3]){el=document.createElement('a');el.href=a[3];el.className='idea-tile';}
@@ -247,6 +254,7 @@
         else render(T[k],'<b>הנה הסוכנים והמערכות שהכי מתאימים לעסק מהסוג שלך</b> 👇','וזו רק ההתחלה 🙂 בפגישת האפיון אילנה תבנה בדיוק לפי איך שהעסק שלך עובד.');
         out.scrollIntoView({behavior:'smooth',block:'start'});
       }
+      document.querySelectorAll('input[name="idea-team"]').forEach(function(r){r.addEventListener('change',function(){if(inp.value.trim()&&!showingAll)run();});});
       document.getElementById('idea-form').addEventListener('submit',function(e){e.preventDefault();run();});
       document.getElementById('idea-ex').addEventListener('click',function(e){if(e.target.tagName==='BUTTON'){inp.value=e.target.textContent;run();}});
       allBtn.addEventListener('click',function(){
