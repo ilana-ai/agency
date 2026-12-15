@@ -1684,3 +1684,6 @@ a.idea-tile:hover, a.idea-tile:focus-visible { transform: translateY(-2px); box-
 .idea-team { display: flex; gap: 18px; justify-content: center; align-items: center; flex-wrap: wrap; margin: 16px 0 0; font-weight: 700; color: var(--navy); }
 .idea-team label { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; cursor: pointer; }
 .idea-team input { width: 18px; height: 18px; accent-color: #B5832A; margin: 0; }
+
+/* עמוד הסוכנים: תת-הכותרת הארוכה בהירו (15.12.2026) */
+.hero-sub-long { display: block; max-width: 860px; margin: .7em auto 0; font-size: clamp(17px, 1.75vw, 21px); line-height: 1.7; font-weight: 600; text-align: center; }
