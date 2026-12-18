@@ -1712,3 +1712,9 @@ a.idea-tile:hover, a.idea-tile:focus-visible { transform: translateY(-2px); box-
   .hp-depts span + span { border-inline-start: 0; }
   .hp-depts span:nth-child(even) { border-inline-start: 1px solid rgba(226,190,94,.4); }
 }
+
+/* hero scroll-down arrow (ai-agents) */
+.hero-down{display:flex;align-items:center;justify-content:center;width:54px;height:54px;margin:26px auto 0;border-radius:50%;border:2px solid #d9b866;color:#e7cd8a;text-decoration:none;transition:background .2s,color .2s;animation:heroDown 2s ease-in-out infinite}
+.hero-down:hover,.hero-down:focus-visible{background:#d9b866;color:#1d2b55}
+@keyframes heroDown{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+@media (prefers-reduced-motion:reduce){.hero-down{animation:none}}
