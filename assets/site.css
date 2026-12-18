@@ -1637,13 +1637,14 @@ a.up-more:hover { text-decoration: underline; }
 }
 
 /* ===== עמוד הבית: ריבועי השירותים בראש העמוד + למה דווקא אילנה + ציטוט (13.12.2026) ===== */
-.hero-chips { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; margin: 4px auto clamp(22px, 3vw, 30px); }
-.hero-chip { display: flex; align-items: center; gap: 10px; padding: 9px 18px 9px 14px; border: 1px solid rgba(226,190,94,.55); border-radius: 14px; background: rgba(8,20,48,.5); color: var(--cream); font-weight: 700; font-size: 16.5px; line-height: 1.2; }
+.hero-chips { display: flex; justify-content: center; flex-wrap: wrap; margin: 4px auto clamp(22px, 3vw, 30px); }
+.hero-chip { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 2px clamp(18px, 3vw, 36px); color: #F3E0AA; font-weight: 700; font-size: clamp(15px, 1.6vw, 18px); line-height: 1.2; text-align: center; }
+.hero-chip + .hero-chip { border-inline-start: 1px solid rgba(226,190,94,.4); }
 .hero-chip svg { width: 40px; height: 40px; flex: none; overflow: visible; }
 @media (max-width: 560px) {
-  .hero-chips { gap: 8px; flex-wrap: nowrap; }
-  .hero-chip { flex: 1 1 0; flex-direction: column; gap: 6px; padding: 12px 6px; font-size: 13.5px; text-align: center; }
-  .hero-chip svg { width: 36px; height: 36px; }
+  .hero-chips { flex-wrap: nowrap; }
+  .hero-chip { flex: 1 1 0; gap: 6px; padding: 2px 8px; font-size: 13.5px; }
+  .hero-chip svg { width: 34px; height: 34px; }
 }
 .why-ilana { max-width: 820px; margin: 0 auto clamp(40px, 5vw, 64px); padding-inline: var(--pad, 20px); }
 .why-ilana h2 { text-align: center; }
