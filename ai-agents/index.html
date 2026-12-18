@@ -133,8 +133,7 @@
         <p class="idea-sub">רשמו מה העסק שלכם עושה - וקבלו רעיונות לסוכני AI ומערכות שמתאימות הכי לעסק מהסוג שלכם!</p>
         <form class="idea-form" id="idea-form" autocomplete="off">
           <label for="idea-input" class="sr-only">מה העסק עושה?</label>
-          <input id="idea-input" type="text" maxlength="120" placeholder="למשל: מטפלת רגשית">
-          <button type="submit" class="btn btn-gold">לרעיונות לעסק שלי ✨</button>
+          <input id="idea-input" type="text" maxlength="120" enterkeyhint="search" placeholder="למשל: מטפלת רגשית">
         </form>
         <div class="idea-team" role="radiogroup" aria-labelledby="idea-team-q">
           <span id="idea-team-q">האם יש לך צוות?</span>
@@ -253,15 +252,16 @@
         var g=document.createElement('div');g.className='idea-grid';ids.forEach(function(id){g.appendChild(tile(id));});out.appendChild(g);
         if(foot){var p=document.createElement('p');p.className='idea-foot';p.innerHTML=foot;out.appendChild(p);}
       }
-      function run(){
-        var k=classify(inp.value); if(!k){inp.focus();return;}
+      function run(quiet){
+        var k=classify(inp.value); if(!k){if(!quiet)inp.focus();return;}
         showingAll=false; allBtn.textContent='להראות את כל הסוכנים והמערכות';
         if(k==='general') render(T.general,'עוד לא הכרתי את סוג העסק הזה בדיוק 🙂 אז הנה מה שמתאים <b>כמעט לכל עסק</b> 👇','ובפגישת האפיון אילנה תבנה בדיוק לפי איך שהעסק שלך עובד.');
         else render(T[k],'<b>הנה הסוכנים והמערכות שהכי מתאימים לעסק מהסוג שלך</b> 👇','וזו רק ההתחלה 🙂 בפגישת האפיון אילנה תבנה בדיוק לפי איך שהעסק שלך עובד.');
-        out.scrollIntoView({behavior:'smooth',block:'start'});
+        if(!quiet)out.scrollIntoView({behavior:'smooth',block:'start'});
       }
       document.querySelectorAll('input[name="idea-team"]').forEach(function(r){r.addEventListener('change',function(){if(inp.value.trim()&&!showingAll)run();});});
-      document.getElementById('idea-form').addEventListener('submit',function(e){e.preventDefault();run();});
+      document.getElementById('idea-form').addEventListener('submit',function(e){e.preventDefault();inp.blur();run();});
+      var tmr;inp.addEventListener('input',function(){clearTimeout(tmr);tmr=setTimeout(function(){if(inp.value.trim().length>=2)run(true);},500);});
       document.getElementById('idea-ex').addEventListener('click',function(e){if(e.target.tagName==='BUTTON'){inp.value=e.target.textContent;run();}});
       allBtn.addEventListener('click',function(){
         if(showingAll){out.innerHTML='';showingAll=false;allBtn.textContent='להראות את כל הסוכנים והמערכות';return;}
