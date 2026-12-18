@@ -1715,7 +1715,9 @@ a.idea-tile:hover, a.idea-tile:focus-visible { transform: translateY(-2px); box-
 }
 
 /* hero scroll-down arrow (ai-agents) */
-.hero-down{display:flex;align-items:center;justify-content:center;width:54px;height:54px;margin:26px auto 0;border-radius:50%;border:2px solid #d9b866;color:#e7cd8a;text-decoration:none;transition:background .2s,color .2s;animation:heroDown 2s ease-in-out infinite}
-.hero-down:hover,.hero-down:focus-visible{background:#d9b866;color:#1d2b55}
+.hd-cta{margin:28px auto 0 !important;text-align:center;font-weight:700;font-size:clamp(17px,1.75vw,20px);line-height:1.4}
+.hero-down{display:flex;align-items:center;justify-content:center;width:56px;height:52px;margin:6px auto 0;color:#e7cd8a;text-decoration:none;transition:color .2s}
+.hero-down svg{animation:heroDown 1.8s ease-in-out infinite}
+.hero-down:hover,.hero-down:focus-visible{color:#fff3c9}
 @keyframes heroDown{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
-@media (prefers-reduced-motion:reduce){.hero-down{animation:none}}
+@media (prefers-reduced-motion:reduce){.hero-down svg{animation:none}}
