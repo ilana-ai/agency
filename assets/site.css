@@ -1638,7 +1638,7 @@ a.up-more:hover { text-decoration: underline; }
 
 /* ===== עמוד הבית: ריבועי השירותים בראש העמוד + למה דווקא אילנה + ציטוט (13.12.2026) ===== */
 .hero-chips { display: flex; justify-content: center; flex-wrap: wrap; margin: 4px auto clamp(22px, 3vw, 30px); }
-.hero-chip { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 2px clamp(18px, 3vw, 36px); color: #F3E0AA; font-weight: 700; font-size: clamp(15px, 1.6vw, 18px); line-height: 1.2; text-align: center; }
+.hero-chip { flex: 0 0 clamp(170px, 19vw, 230px); display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 2px 10px; color: #F3E0AA; font-weight: 700; font-size: clamp(15px, 1.6vw, 18px); line-height: 1.2; text-align: center; }
 .hero-chip + .hero-chip { border-inline-start: 1px solid rgba(226,190,94,.4); }
 .hero-chip svg { width: 40px; height: 40px; flex: none; overflow: visible; }
 @media (max-width: 560px) {
